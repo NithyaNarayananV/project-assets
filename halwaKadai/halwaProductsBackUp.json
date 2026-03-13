@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "Carrot Halwa",
+    "ProductCode": "P1",
+    "Description": "Delicious carrot halwa made with fresh carrots, milk, and nuts.",
+    "IsActive": true,
+    "Image_URL__c": "https://raw.githubusercontent.com/NithyaNarayananV/project-assets/refs/heads/main/halwaKadai/carrot-halwa.jpg",
+    "HomePage_Visible__c": false,
+    "Tag__c": "",
+    "Price__c": 350,
+    "Image_uploaded_to_Github__c": false
+  },
+  {
+    "Name": "Badam Halwa",
+    "ProductCode": "P2",
+    "Description": "Rich almond halwa made with premium almonds and saffron.",
+    "IsActive": true,
+    "Image_URL__c": "https://raw.githubusercontent.com/NithyaNarayananV/project-assets/refs/heads/main/halwaKadai/badam-halwa.png",
+    "HomePage_Visible__c": true,
+    "Tag__c": "",
+    "Price__c": 720,
+    "Image_uploaded_to_Github__c": false
+  },
+  {
+    "Name": "Wheat Halwa",
+    "ProductCode": "P3",
+    "Description": "Classic wheat halwa, light and fragrant with cardamom.",
+    "IsActive": true,
+    "Image_URL__c": "https://raw.githubusercontent.com/NithyaNarayananV/project-assets/refs/heads/main/halwaKadai/wheat-halwa.jpg",
+    "HomePage_Visible__c": false,
+    "Tag__c": "",
+    "Price__c": 1200,
+    "Image_uploaded_to_Github__c": false
+  },
+  {
+    "Name": "Moong Dal Halwa",
+    "ProductCode": "P4",
+    "Description": "Traditional lentil halwa, rich and melt-in-your-mouth.",
+    "IsActive": true,
+    "Image_URL__c": "https://raw.githubusercontent.com/NithyaNarayananV/project-assets/refs/heads/main/halwaKadai/moongdal-halwa.png",
+    "HomePage_Visible__c": true,
+    "Tag__c": "",
+    "Price__c": 350,
+    "Image_uploaded_to_Github__c": false
+  },
+  {
+    "Name": "Fruit Halwa",
+    "ProductCode": "P5",
+    "Description": "Dry fruits halwa, nutritious and delicious.",
+    "IsActive": true,
+    "Image_URL__c": "https://raw.githubusercontent.com/NithyaNarayananV/project-assets/refs/heads/main/halwaKadai/fruit-halwa.png",
+    "HomePage_Visible__c": false,
+    "Tag__c": "New",
+    "Price__c": 300,
+    "Image_uploaded_to_Github__c": false
+  },
+  {
+    "Name": "Beetroot Halwa",
+    "ProductCode": "P6",
+    "Description": "Reddish Beetroot Halwa",
+    "IsActive": true,
+    "Image_URL__c": "https://raw.githubusercontent.com/NithyaNarayananV/project-assets/refs/heads/main/halwaKadai/Beetroot-Halwa.png",
+    "HomePage_Visible__c": true,
+    "Tag__c": "New",
+    "Price__c": 600,
+    "Image_uploaded_to_Github__c": false
+  }
+]
